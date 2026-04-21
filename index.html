@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonic Mystery Activity</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Midnight Line: Friend Event VN</h1>
+      <p class="subtitle">Private voice-acted visual novel for Discord hangouts.</p>
+      <div class="card">
+        <p id="status">Initializing Discord SDK...</p>
+        <button id="authorizeBtn" disabled>Authorize with Discord</button>
+      </div>
+      <div class="vn card">
+        <div class="vn-stage" id="stageBackdrop">
+          <div class="character-card">
+            <div class="portrait" id="portrait"></div>
+            <div>
+              <h2 id="speakerName">Narrator</h2>
+              <p id="sceneTitle" class="scene-title"></p>
+            </div>
+          </div>
+        </div>
+        <div class="dialogue">
+          <p id="lineText">Loading story...</p>
+          <p id="voiceCue" class="voice-cue"></p>
+        </div>
+        <div id="choices" class="choices"></div>
+        <div class="actions">
+          <button id="nextBtn">Next</button>
+          <button id="restartBtn" class="secondary">Restart</button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

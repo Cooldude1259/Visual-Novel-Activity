@@ -1,0 +1,95 @@
+{
+  "start": "opening",
+  "nodes": {
+    "opening": {
+      "scene": "Midnight Platform",
+      "backdrop": "linear-gradient(180deg, #5b6fb7, #1c1f3b)",
+      "speaker": "Host",
+      "portrait": "#6f86ff",
+      "text": "Welcome aboard. Tonight is a voice-acted mystery made just for friends.",
+      "voiceCue": "Actor cue: warm tone, medium pace.",
+      "next": "rules"
+    },
+    "rules": {
+      "scene": "Midnight Platform",
+      "backdrop": "linear-gradient(180deg, #5b6fb7, #1c1f3b)",
+      "speaker": "Host",
+      "portrait": "#6f86ff",
+      "text": "Pick your character voice and keep each response dramatic and short.",
+      "voiceCue": "Actor cue: emphasize 'dramatic and short'.",
+      "choices": [
+        { "label": "Start with interrogation", "to": "interrogation" },
+        { "label": "Start with exploration", "to": "exploration" }
+      ]
+    },
+    "interrogation": {
+      "scene": "Dining Car",
+      "backdrop": "linear-gradient(180deg, #7d4d7c, #291f32)",
+      "speaker": "Detective",
+      "portrait": "#d088ff",
+      "text": "I need statements now. Who saw the missing key last?",
+      "voiceCue": "Actor cue: firm tone with urgency.",
+      "choices": [
+        { "label": "Question the musician", "to": "musician" },
+        { "label": "Question the engineer", "to": "engineer" }
+      ]
+    },
+    "exploration": {
+      "scene": "Storage Car",
+      "backdrop": "linear-gradient(180deg, #4c726f, #1a3335)",
+      "speaker": "Narrator",
+      "portrait": "#70c7be",
+      "text": "Crates rattle as the train turns. A silver pass glints under a box.",
+      "voiceCue": "Actor cue: slower pace, suspenseful.",
+      "next": "clueFound"
+    },
+    "musician": {
+      "scene": "Dining Car",
+      "backdrop": "linear-gradient(180deg, #7d4d7c, #291f32)",
+      "speaker": "Musician",
+      "portrait": "#ff9fc5",
+      "text": "I heard a door slam before the lights flickered. That's all I know.",
+      "voiceCue": "Actor cue: nervous, shaky confidence.",
+      "next": "clueFound"
+    },
+    "engineer": {
+      "scene": "Engine Room",
+      "backdrop": "linear-gradient(180deg, #6e4f3b, #2d1d16)",
+      "speaker": "Engineer",
+      "portrait": "#f2b27d",
+      "text": "The emergency brakes were primed, but I did not touch them.",
+      "voiceCue": "Actor cue: defensive, then soften.",
+      "next": "clueFound"
+    },
+    "clueFound": {
+      "scene": "Hallway",
+      "backdrop": "linear-gradient(180deg, #495f8f, #1c243e)",
+      "speaker": "Narrator",
+      "portrait": "#85a2ff",
+      "text": "You gather two clues: a silver pass and a broken metronome spring.",
+      "voiceCue": "Actor cue: confident reveal.",
+      "choices": [
+        { "label": "Accuse the musician", "to": "endingA" },
+        { "label": "Accuse the engineer", "to": "endingB" }
+      ]
+    },
+    "endingA": {
+      "scene": "Final Reveal",
+      "backdrop": "linear-gradient(180deg, #8f4163, #311626)",
+      "speaker": "Host",
+      "portrait": "#ff8eb0",
+      "text": "Twist! The musician planted a fake clue to hide a birthday surprise.",
+      "voiceCue": "Actor cue: playful reveal.",
+      "end": true
+    },
+    "endingB": {
+      "scene": "Final Reveal",
+      "backdrop": "linear-gradient(180deg, #6f5e39, #2d2414)",
+      "speaker": "Host",
+      "portrait": "#ffd178",
+      "text": "Twist! The engineer locked the car while preparing the finale gift.",
+      "voiceCue": "Actor cue: warm ending with laughter.",
+      "end": true
+    }
+  }
+}

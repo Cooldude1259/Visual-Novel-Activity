@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f1120;
+  color: #f3f4ff;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: #c6cae3;
+}
+
+.card {
+  background: #1a1f34;
+  border: 1px solid #2a3361;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+button,
+.button-link {
+  appearance: none;
+  border: none;
+  background: #5865f2;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.secondary {
+  background: #394170;
+}
+
+.vn {
+  padding: 0;
+  overflow: hidden;
+}
+
+.vn-stage {
+  min-height: 220px;
+  padding: 16px;
+  background: linear-gradient(180deg, #3a4a74, #1d2136);
+}
+
+.character-card {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.portrait {
+  width: 80px;
+  height: 80px;
+  border-radius: 999px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  background: #6070c9;
+}
+
+.scene-title {
+  margin: 0;
+  color: #d8ddff;
+}
+
+.dialogue {
+  padding: 16px;
+  border-top: 1px solid #2a3361;
+}
+
+.dialogue p {
+  margin: 0;
+}
+
+.voice-cue {
+  margin-top: 10px !important;
+  color: #bdc5f5;
+  font-size: 0.92rem;
+}
+
+.choices {
+  padding: 0 16px 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.choice-btn {
+  text-align: left;
+}
+
+.actions {
+  padding: 0 16px 16px;
+  display: flex;
+  gap: 10px;
+}
